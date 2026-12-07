@@ -107,11 +107,12 @@ Enable **Settings → Pages → Source → GitHub Actions**. `pages.yml` builds/
 The first paper's citation was verified using [Crossref's DOI record](https://api.crossref.org/works/10.1016/j.knosys.2025.114449) and [Elsevier's article metadata](https://api.elsevier.com/content/article/pii/S0950705125014881). The IRP 14 association was supplied by the author; subject tags are editorial. No working papers were invented to populate the empty section.
 
 <!-- BEGIN RESEARCH -->
-31 publication/preprint record(s); 11 working paper(s).
+32 publication/preprint record(s); 11 working paper(s).
 
 | Title | IRP | Year | Type |
 | --- | --- | --- | --- |
 | [Enhancing large language models for bitcoin time series forecasting](https://www.sciencedirect.com/science/article/pii/S0950705125014881) | 14 | 2025 | journal-article |
+| [Applications of interpretable and explainable machine learning in insurance pricing](https://link.springer.com/article/10.1007/s44163-026-02980-9#citeas) | 16 | 2026 | journal-article |
 | [Hierarchy Aware Probabilistic Forecasting : Methodology and Application to Private Debt Market](https://zenodo.org/records/24163414) | 14 | 2025 | preprint |
 | [Finance professionals' demands on AI: beyond accuracy and explainability](https://zenodo.org/records/24165581) | 9 | 2026 | journal-article |
 | [Investigating explainable artificial intelligence in financial time series modeling](https://zenodo.org/records/24165806) | 16 | 2026 | journal-article |
