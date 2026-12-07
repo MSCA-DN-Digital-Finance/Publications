@@ -311,11 +311,13 @@
           "Bern University of Applied Sciences (BFH)"
         ],
         "research_interests": "XAI, Machine Learning, Finance",
-        "orcid": "",
+        "orcid": "0009-0008-0240-5702",
         "links": {
+          "ORCID": "https://orcid.org/0009-0008-0240-5702",
           "GitHub": "https://github.com/jpcreil"
         },
-        "source_url": "https://beta.digital-finance-msca.com/people/jens-reil/"
+        "source_url": "https://beta.digital-finance-msca.com/people/jens-reil/",
+        "orcid_source": "https://zenodo.org/records/24934266"
       }
     },
     {
