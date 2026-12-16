@@ -107,7 +107,7 @@ Enable **Settings → Pages → Source → GitHub Actions**. `pages.yml` builds/
 The first paper's citation was verified using [Crossref's DOI record](https://api.crossref.org/works/10.1016/j.knosys.2025.114449) and [Elsevier's article metadata](https://api.elsevier.com/content/article/pii/S0950705125014881). The IRP 14 association was supplied by the author; subject tags are editorial. No working papers were invented to populate the empty section.
 
 <!-- BEGIN RESEARCH -->
-32 publication/preprint record(s); 11 working paper(s).
+33 publication/preprint record(s); 11 working paper(s).
 
 | Title | IRP | Year | Type |
 | --- | --- | --- | --- |
@@ -143,6 +143,7 @@ The first paper's citation was verified using [Crossref's DOI record](https://ap
 | [Do Investors Buy Innovation: Market Responses to Ethereum Development Milestones](https://zenodo.org/records/24377404) | 7 | 2026 | other |
 | [AI-Based Financial Recommender Systems: A Systematic Review of Methods, Evaluation Practices, and Open Challenges](https://zenodo.org/records/24469999) | 4 | 2026 | preprint |
 | [Decarbonizing the S&P 500: sectoral trade-offs under tracking-error constraints](https://zenodo.org/records/25003271) | 17 | 2026 | journal-article |
+| [ReSHAP: A Redundancy-Weighted Generalization of Shapley Attribution - Extended Version](https://zenodo.org/records/25227959) | 16 | 2026 | other |
 | Polymarked: Imporving physical density estimation with prediction markets | 14;15;8;7;12 |  | in-progress |
 | Hierarchical Morphology Search | 14 | 2026 | in-progress |
 | Scaling Tabular Foundation Models for Credit Scoring | 14 | 2026 | in-progress |
