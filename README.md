@@ -135,7 +135,7 @@ The first paper's citation was verified using [Crossref's DOI record](https://ap
 | [Integrating Physical Climate Hazards into Real Estate Collateral Valuation; A Stochastic Multi-Hazard Framework](https://zenodo.org/records/24365875) | 2 | 2026 | preprint |
 | [Do Established Cryptocurrency Findings Survive Extended Data?](https://zenodo.org/records/24366570) | 7;8 | 2026 | preprint |
 | [Financial Risk Meters in Taiwan's High-Cap Sectors](https://zenodo.org/records/24366583) | 8 | 2025 | preprint |
-| [Racing the News: Nanosecond Market Efficiency at Eurex and CME](https://zenodo.org/records/24373947) | 12 | 2026 | preprint |
+| [Racing the News: Nanosecond Market Microstructure at Eurex and CME](https://zenodo.org/records/25487288) | 12 | 2026 | preprint |
 | [AI Listening to Central Banks: From Words to Markets and Macroeconomic Outcomes](https://zenodo.org/records/24374719) | 12 | 2026 | preprint |
 | [LLM-Driven Stock Prediction: Capturing Market Trends with LLaMA](https://zenodo.org/records/24374971) | 12 | 2025 | other |
 | [Quantlet: the code snippet knowledge platform](https://zenodo.org/records/24376862) | 7 | 2026 | journal-article |
